@@ -1,0 +1,13 @@
+=== Lean 4.35.0 (-DwarningAsError=true) ===
+'StokesDisk.higher_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StokesDisk.nonresonance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StokesDisk.multiplier_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StokesDisk.schur_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StokesDisk.sideband_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StokesDisk.sideband_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StokesDisk.majorant_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Python Offline Verifier (python3 -I -B verify_pc13675.py) ===
+PASS carrier through cubic solvability, flux and both sideband couplings
+PASS 501 matrix squares, 4096 sector and period tests, 3 majorants to degree 64
+PASS 5 negative controls
